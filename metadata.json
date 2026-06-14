@@ -1,0 +1,6 @@
+{
+  "name": "NusaHub",
+  "description": "Satu platform untuk UMKM, jasa, komunitas, dan layanan lokal warga Indonesia.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
